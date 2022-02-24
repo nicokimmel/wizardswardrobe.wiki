@@ -1,5 +1,3 @@
-# FAQ
-
 * Who is this addon for?
 
     The target group of this addon are people who do raids and create setups for each boss. If you just need some setups here and there you probably should look into Dressing Room or Alpha Gear.
