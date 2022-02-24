@@ -4,7 +4,7 @@ SetCurrentQuickslot(10)
 ```
 Will set your quickslot to the given ID (one of the red numbers). Useful when using Heroism potions at a specific boss.
 
-![](https://media.discordapp.net/attachments/937471521943855155/937473715623587890/unknown.png?width=377&height=266)
+![](https://media.discordapp.net/attachments/937471521943855155/937473715623587890/unknown.png)
 
 
 ## HideGroup
