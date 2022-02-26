@@ -12,7 +12,7 @@ It uses the BOSS_CHANGE_EVENT which gets triggered when the boss bar shows up. T
 ## How to withdraw from/deposit to bank?
 Just open the WW window and bank at the same time and you will see small chest icons.
 
-## How can I save setups?
+## How do I save setups?
 There is a save button on the right side of every setup. But you can also save things individually when pressing the buttons on the right side. Look at the ?-Tooltip on the bottom right. **Setups are only saved to disk when reloading UI or logging off.** Tipp: Enter /reloadui after saving your setups.
 
 ## How do the substitute setups work?
@@ -21,7 +21,7 @@ Those setups will be loaded when having no boss/trash setup saved in a supported
 ## What does the prebuff feature do?
 You can click on the little icon on the bottom menu of the Wizard's GUI to open the prebuff dialog. There you can drag and drop skills onto the prebuff bars.
 If toggle is checked WW will keep the spells on your bars until you press that same hotkey again. Non-toggle spells will swap back once you press the spell. **Normal spells need ~500ms delay, channeled abilities might need more. Acceleration for example needs 1500ms delay.** You'll have to experiment a bit to find out what works best for you.
-**Bars with more then one spell will automatically switch to toggle.**
+**Bars with more than one spell will automatically switch to toggle.**
 
 ## It does not respec my CP?
 Nope. It does only change slottables and I probably won't change this. You got plenty of CP with the CP 2.0 system.
