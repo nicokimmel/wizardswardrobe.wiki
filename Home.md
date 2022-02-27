@@ -7,7 +7,6 @@ Throw all your setups into the wardrobe and let the wizard equip them exactly wh
 * [FAQ](FAQ)
 * [Code Snippets](Code-Snippets)
 
-
 ## 
 
 > This Add-on is not created by, affiliated with or sponsored by ZeniMax Media Inc. or its affiliates.
