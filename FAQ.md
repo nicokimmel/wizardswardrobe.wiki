@@ -1,13 +1,14 @@
 ## Who is this addon for?
-
 The target group of this addon are people who do raids and create setups for each boss. If you just need some setups here and there you probably should look into Dressing Room or Alpha Gear.
 
 ## How to open the window?
-
 You have to type **/wizard** or bind a hotkey. If you open it on one scene (e.g. your inventory) it will remember the state and position.
 
 ## How does the addon track bosses?
 It uses the BOSS_CHANGE_EVENT which gets triggered when the boss bar shows up. That’s why you have to be very close to some bosses (e.g. Ash Titan in RG). In some trials I use coordinates to load setups before the boss spawns (e.g. Factotum in HoF or first boss MoL). 
+
+## Why does it not load my setups anymore?
+Check if you have a boss selected via the "Modify" dialog. Since update 1.8 setups are more flexible and you have to select a boss for each setup.
 
 ## How to withdraw from/deposit to bank?
 Just open the WW window and bank at the same time and you will see small chest icons.
@@ -29,17 +30,9 @@ Nope. It does only change slottables and I probably won't change this. You got p
 ## Are there still hotkeys to swap manually?
 Yes. ESC > Controls > Addon Keybindings
 
-## Is there a possibility to create multiple trash setups?
-Yes, look one question below.
-
 ## How does the custom lua feature work?
 This code is executed as soon as the setup is loaded. You can put just about anything in there.
 Here are some handy code snippets: [Code Snippets](https://github.com/nicokimmel/wizardswardrobe/wiki/Code-Snippets)
-
-## How do custom proc conditions work?
-Custom conditions can be applied to custom setups (general tab or extra slots) via the dropdown.
-* BOSS_CHANGE: Boss at which the setup should be equipped. Condition is the boss name and it's case-sensitive.
-* TRASH_AFTER_BOSS: This setup will be loaded instead of the upper trash setup. Condition is the boss name after which the trash setups will be changed. (e.g. Setup with daedra glyph after Bahsei in Rockgrove)
 
 ## Can you implement feature XY?
 I get a lot of feature request every day and most of them are very specific. But I only want to implement features that are useful for everyone. So if you think that your idea could fit into the addon, do not hesitate to text me. Send a mail to @ownedbynico ingame on EU or via esoui PM.
