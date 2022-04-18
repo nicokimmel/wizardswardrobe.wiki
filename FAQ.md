@@ -11,7 +11,7 @@ It uses the BOSS_CHANGE_EVENT which gets triggered when the boss bar shows up. T
 Check if you have a boss selected via the "Modify" dialog. Since update 1.8 setups are more flexible and you have to select a boss for each setup.
 
 ## How to withdraw from/deposit to bank?
-Just open the WW window and bank at the same time and you will see small chest icons.
+Just open the WW window and bank at the same time and you will see small chest icons. Tooltip will tell you what to do.
 
 ## How do I save setups?
 There is a save button on the right side of every setup. But you can also save things individually when pressing the buttons on the right side. Look at the ?-Tooltip on the bottom right. **Setups are only saved to disk when reloading UI or logging off.** Tipp: Enter /reloadui after saving your setups.
