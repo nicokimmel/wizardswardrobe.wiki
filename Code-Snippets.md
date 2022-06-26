@@ -1,10 +1,11 @@
 ## Swapping Quickslot
 ```Lua
-SetCurrentQuickslot(10)
+SetCurrentQuickslot(4)
 ```
 Will set your quickslot to the given ID (one of the red numbers). Useful when using Heroism potions at a specific boss.
 
-![](https://media.discordapp.net/attachments/944091606829637642/946482784627736696/slots.jpg)
+
+![](https://user-images.githubusercontent.com/31391271/175799148-2e5dcef8-a493-4c46-9514-b31e2c7cf070.png)
 
 
 ## HideGroup
